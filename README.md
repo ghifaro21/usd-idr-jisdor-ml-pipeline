@@ -161,5 +161,5 @@ __pycache__/
 ## Kontributor & Konteks Proyek
 
 * **Penulis:** Ilham Taufiq Ghifari ([@ghifaro21](https://github.com/ghifaro21))
-* **Afiliasi:** S1 Sains Data, Universitas Logistik dan Bisnis Internasional (ULBI) — Mata Kuliah *Machine Learning dan Prediksi Pasar*
+* **Afiliasi:** S1 Sains Data, Universitas Logistik dan Bisnis Internasional (ULBI) - Mata Kuliah *Machine Learning dan Prediksi Pasar*
 * **Sumber Data:** [Bank Indonesia — Informasi Kurs JISDOR](https://www.bi.go.id/id/statistik/informasi-kurs/jisdor)
